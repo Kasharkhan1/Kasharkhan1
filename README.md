@@ -19,10 +19,10 @@ I work on computer vision for agriculture and on IoT, embedded systems and robot
 
 | Project | What it is | Tech |
 |---|---|---|
-| [Weed Detection Using Computer Vision](#) | Final year project. Collected and annotated my own field images, then trained and tested YOLOv11 and RF-DETR. Best results: 94% precision, 87.8% recall, 88.3% mAP@50. | Python, PyTorch, YOLOv11, RF-DETR, Roboflow, Colab |
-| [Smart Agriculture Monitoring & Irrigation](#) | Arduino system for field monitoring and safe irrigation control. | Arduino, sensors, relay modules |
-| [Robotic Cars](#) | Bluetooth-controlled car, IR-based robotic car and an autonomous robot. | Arduino, motor drivers, Bluetooth, IR sensors |
-| [Arduino Mini Projects](#) | Smart temperature control, traffic light system, cookie thief alarm, LCD display, motor on/off with a transistor. | Arduino, Embedded C/C++ |
+| [Weed Detection Using Computer Vision](https://github.com/Kasharkhan1/weed-detection-yolov11-rfdetr) | Final year project. Collected and annotated my own field images, then trained and tested YOLOv11 and RF-DETR. Best results: 94% precision, 87.8% recall, 88.3% mAP@50. | Python, PyTorch, YOLOv11, RF-DETR, Roboflow, Colab |
+| [Smart Agriculture Monitoring & Irrigation](https://github.com/Kasharkhan1/smart-agriculture-irrigation) | Arduino system for field monitoring and safe irrigation control. | Arduino, sensors, relay modules |
+| [Robotic Cars](https://github.com/Kasharkhan1/arduino-robotic-cars) | Bluetooth-controlled car, IR-based robotic car and an autonomous robot. | Arduino, motor drivers, Bluetooth, IR sensors |
+| [Arduino Mini Projects](https://github.com/Kasharkhan1/arduino-mini-projects) | Smart temperature control, traffic light system, cookie thief alarm, LCD display, motor on/off with a transistor. | Arduino, Embedded C/C++ |
 
 ## 📜 Training & Certifications
 
